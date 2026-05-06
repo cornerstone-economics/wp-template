@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+type: generic
+title: "Paper title goes here"
+abstract: "One-paragraph abstract."
+authors:
+  - family-names: "de Kort"
+    given-names: "Rendell"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    email: "rendell@c-economics.com"
+    affiliation: "Cornerstone Economics; Vrije Universiteit Amsterdam"
+date-released: "2026-01-01"
+version: "1.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.0000000"
+    description: "Zenodo concept DOI"
+keywords:
+  - small-state economics
+  - resilience
+  - working paper
+license: CC-BY-4.0
+repository-code: "https://github.com/cornerstone-economics/wp-yyyy-nn-shortname"
+url: "https://papers.c-economics.com/wp-yyyy-nn"

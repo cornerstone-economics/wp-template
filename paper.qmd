@@ -1,0 +1,84 @@
+---
+title: "Paper title goes here"
+subtitle: "Optional subtitle"
+author:
+  - name: Rendell de Kort
+    orcid: 0000-0000-0000-0000
+    email: rendell@c-economics.com
+    affiliations:
+      - name: Cornerstone Economics
+      - name: Vrije Universiteit Amsterdam
+date: today
+date-format: "MMMM YYYY"
+abstract: |
+  One paragraph. Lead with the question or claim, name the data and method,
+  state the headline finding, and end with the implication. Three to five
+  sentences. No bullet points.
+keywords:
+  - keyword one
+  - keyword two
+  - keyword three
+jel-codes:
+  - O10
+  - F60
+ce-paper-number: "WP-YYYY-NN"
+ce-version: "1.0"
+ce-doi: "TBD on first release"
+bibliography: references.bib
+csl: https://www.zotero.org/styles/american-economic-association
+format:
+  pdf: default
+  html: default
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+# Introduction
+
+Open with the question. State why the standard view is incomplete or wrong.
+Foreshadow the headline finding in one sentence. Place the paper in two
+or three sentences of literature, no more.
+
+# Background and motivation
+
+Concrete context for the case at hand. Avoid restating common knowledge.
+Cite where the reader needs an external anchor [@example2024].
+
+# Data and method
+
+Describe the data, the construction, and the analytical approach. Be
+explicit about what the data can and cannot speak to. If a single input
+swings the headline result by more than fifteen to twenty percent, present
+it as a sensitivity, not a point estimate.
+
+# Findings
+
+State the result first. Then the figure or table. Then the qualifications.
+
+```{r, fig.cap="Caption goes here. Source: dataset name and year."}
+# Iteration: 1
+# library(ggplot2)
+# ggplot(...)
+```
+
+# Discussion
+
+What does the result mean for the literature, for policy, and for the
+specific small-state question motivating the paper. Connect back to CAS
+or DCT only where the connection earns its keep.
+
+# Limitations
+
+Be specific. Vague limitations sections damage credibility.
+
+# Conclusion
+
+Restate the contribution in one paragraph. No bullets. No recap of what
+was just said.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::
